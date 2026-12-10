@@ -1,0 +1,10 @@
+{
+  "name": "playwright-stripe-tax-fixtures",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Deterministic US 5 tax-free state & leading-zero ZIP fixtures for Playwright and Stripe Tax E2E QA suites.",
+  "scripts": {
+    "test": "node --test tests/tax-fixtures.test.mjs"
+  },
+  "license": "MIT"
+}
