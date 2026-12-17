@@ -1,7 +1,7 @@
 # Playwright & Stripe Tax — US 5 Tax-Free States QA Fixtures
 
 [![Deterministic Seeds](https://img.shields.io/badge/Fixtures-Deterministic%20Seeds-16a34a)](https://addressqa.com/tax-free-states/)
-[![Playwright Ready](https://img.shields.io/badge/E2E-Playwright%20%2B%20Stripe%20Tax-4f46e5)](https://addressqa.com/docs/playwright-address-testing/)
+[![Playwright Ready](https://img.shields.io/badge/E2E-Playwright%20%2B%20Stripe%20Tax-4f46e5)](https://addressqa.com/docs/playwright-checkout-address-fixtures/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 Runnable Playwright + Node test fixtures for verifying **0% US sales-tax checkout flows, state-border tax transitions, and Northeast leading-zero ZIP regressions** without touching real customer PII — built with [AddressQA](https://addressqa.com/).
@@ -53,7 +53,7 @@ curl -s "https://addressqa.com/api/v1/fixtures?country=US&state=NH&seed=qa-nh-ze
 
 - US 5 Tax-Free States interactive hub & state-by-state caveats: [addressqa.com/tax-free-states/](https://addressqa.com/tax-free-states/)
 - State detail generators: [Oregon](https://addressqa.com/states/oregon-address-generator/) · [Delaware](https://addressqa.com/states/delaware-address-generator/) · [New Hampshire](https://addressqa.com/states/new-hampshire-address-generator/) · [Montana](https://addressqa.com/states/montana-address-generator/) · [Alaska](https://addressqa.com/states/alaska-address-generator/)
-- Playwright checkout testing guide: [addressqa.com/docs/playwright-address-testing/](https://addressqa.com/docs/playwright-address-testing/)
+- Playwright checkout testing guide: [addressqa.com/docs/playwright-checkout-address-fixtures/](https://addressqa.com/docs/playwright-checkout-address-fixtures/)
 - Synthetic test persona console: [addressqa.com/identity-generator/](https://addressqa.com/identity-generator/)
 
 ## License
